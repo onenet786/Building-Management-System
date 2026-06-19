@@ -1,0 +1,6 @@
+{
+  "name": "Building Management System",
+  "description": "Enterprise GCC multi-tenant SaaS platform for UAE and KSA real estate, managing assets, tenants, PDCs, chiller billing, CAFM, and immigration compliance with self-hosted private server backups.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
